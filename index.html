@@ -23,7 +23,7 @@
       font-family: 'Silkscreen', monospace;
     }
 
-    /* Sfondi sovrapposti */
+    
     .bg-layer {
       position: fixed;
       inset: 0;
@@ -86,7 +86,7 @@
       pointer-events: auto;
     }
 
-    /* ================= SCENA 1: INCONTRO (MOLTO PIÙ GRANDI) ================= */
+    
     .header-title {
       font-family: 'Silkscreen', monospace;
       font-size: clamp(1.35rem, 3.2vw, 2.2rem);
@@ -176,7 +176,7 @@
       pointer-events: auto;
     }
 
-    /* ================= SCENA 2: BUSTA (SOLO IMMAGINE, INGRANDIMENTO FORTE) ================= */
+    
     .envelope-wrapper {
       display: flex;
       flex-direction: column;
@@ -209,7 +209,7 @@
     .envelope-box[data-step="3"] .busta-img { transform: scale(1.62); }
     .envelope-box[data-step="4"] .busta-img { transform: scale(2.25); }
 
-    /* ================= SCENA 3: LETTERA ================= */
+    
     .letter-card {
       width: min(640px, 92vw);
       min-height: 400px;
@@ -322,7 +322,7 @@
       background: rgba(255, 255, 255, 0.18);
     }
 
-    /* ================= SCENA 4: SCHERMATA FINALE DEDICATA (PAGINA 6 - MOLTO PIÙ GRANDE) ================= */
+    
     .final-card {
       width: min(640px, 94vw);
       max-height: 94vh;
@@ -430,12 +430,12 @@
 </head>
 <body>
 
-  <!-- Sfondi -->
+  
   <div id="bg-luce" class="bg-layer"></div>
   <div id="bg-buio" class="bg-layer"></div>
 
   <main class="stage">
-    <!-- SCENA 1: INCONTRO -->
+    
     <section id="scene-1" class="scene active">
       <h1 class="header-title">ZICHI'S BIRTHDAY</h1>
 
@@ -447,7 +447,7 @@
       <button id="btn-scene1" class="btn-clean">premi per aprire</button>
     </section>
 
-    <!-- SCENA 2: BUSTA (SOLO LA BUSTA CHE SI INGRANDISCE) -->
+    
     <section id="scene-2" class="scene">
       <div class="envelope-wrapper">
         <div id="envelope-box" class="envelope-box" data-step="1">
@@ -456,7 +456,7 @@
       </div>
     </section>
 
-    <!-- SCENA 3: LETTERA (PAGINE 1 - 5) -->
+   
     <section id="scene-3" class="scene">
       <article class="letter-card">
         <div class="letter-header">
@@ -474,7 +474,7 @@
       </article>
     </section>
 
-    <!-- SCENA 4: SCHERMATA FINALE DEDICATA (PAGINA 6) -->
+   
     <section id="scene-4" class="scene">
       <div class="final-card">
         <div class="final-header">
@@ -574,7 +574,7 @@
       updateEnvelopeStep();
     });
 
-    // Sequenza busta in 4 click (al 5° apre la lettera)
+    
     function handleEnvelopeClick() {
       if (currentStep < 4) {
         currentStep++;
@@ -595,7 +595,7 @@
       spriteBusta.src = stepData.img;
     }
 
-    // Scena 3: Lettera (Pagine 1-5)
+    
     function renderPage(index) {
       clearInterval(typingTimer);
       const page = pages[index];
